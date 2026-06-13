@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Riz AI",
+  "description": "Asisten AI pribadi cerdas yang ditenagai oleh Gemini, dilengkapi asisten kode, penerjemah, penulis kreatif, asisten tangkapan layar, dan memori obrolan persisten.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
